@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/manke/OneDrive/Documents/NetBeansProjects/FieldCT5WebApp/web/WEB-INF/glassfish-web.xml</file>
+            <file>file:/C:/Users/manke/OneDrive/Documents/NetBeansProjects/FieldCT5WebApp/web/menu.jsp</file>
+            <file>file:/C:/Users/manke/OneDrive/Documents/NetBeansProjects/FieldCT5WebApp/web/WEB-INF/web.xml</file>
+            <file>file:/C:/Users/manke/OneDrive/Documents/NetBeansProjects/FieldCT5WebApp/src/java/za/ac/tut/web/oldest_agent.java</file>
+            <file>file:/C:/Users/manke/OneDrive/Documents/NetBeansProjects/FieldCT5WebApp/web/login.jsp</file>
+            <file>file:/C:/Users/manke/OneDrive/Documents/NetBeansProjects/FieldCT5WebApp/web/range_outcome.jsp</file>
+            <file>file:/C:/Users/manke/OneDrive/Documents/NetBeansProjects/FieldCT5WebApp/src/java/za/ac/tut/web/adminServlet.java</file>
+            <file>file:/C:/Users/manke/OneDrive/Documents/NetBeansProjects/FieldCT5WebApp/web/list_agent.jsp</file>
+            <file>file:/C:/Users/manke/OneDrive/Documents/NetBeansProjects/FieldCT5WebApp/src/java/za/ac/tut/web/rangeAgentServlet.java</file>
+            <file>file:/C:/Users/manke/OneDrive/Documents/NetBeansProjects/FieldCT5WebApp/src/java/za/ac/tut/web/marriedAgentServlet.java</file>
+            <file>file:/C:/Users/manke/OneDrive/Documents/NetBeansProjects/FieldCT5WebApp/web/list_marriedagent.jsp</file>
+            <file>file:/C:/Users/manke/OneDrive/Documents/NetBeansProjects/FieldCT5WebApp/web/index.html</file>
+            <file>file:/C:/Users/manke/OneDrive/Documents/NetBeansProjects/FieldCT5WebApp/web/get_all_outcome.jsp</file>
+            <file>file:/C:/Users/manke/OneDrive/Documents/NetBeansProjects/FieldCT5WebApp/web/married_agent_outcome.jsp</file>
+            <file>file:/C:/Users/manke/OneDrive/Documents/NetBeansProjects/FieldCT5WebApp/web/manager.jsp</file>
+            <file>file:/C:/Users/manke/OneDrive/Documents/NetBeansProjects/FieldCT5WebApp/web/admin.jsp</file>
+            <file>file:/C:/Users/manke/OneDrive/Documents/NetBeansProjects/FieldCT5WebApp/web/login_error.jsp</file>
+            <file>file:/C:/Users/manke/OneDrive/Documents/NetBeansProjects/FieldCT5WebApp/web/gender_outcome.jsp</file>
+            <file>file:/C:/Users/manke/OneDrive/Documents/NetBeansProjects/FieldCT5WebApp/web/range_agent_outcome.jsp</file>
+            <file>file:/C:/Users/manke/OneDrive/Documents/NetBeansProjects/FieldCT5WebApp/web/unauthorised_error.jsp</file>
+            <file>file:/C:/Users/manke/OneDrive/Documents/NetBeansProjects/FieldCT5WebApp/web/admin_outcome.jsp</file>
+            <file>file:/C:/Users/manke/OneDrive/Documents/NetBeansProjects/FieldCT5WebApp/src/java/za/ac/tut/web/logOutServlet.java</file>
+            <file>file:/C:/Users/manke/OneDrive/Documents/NetBeansProjects/FieldCT5WebApp/src/java/za/ac/tut/web/genderServlet.java</file>
+            <file>file:/C:/Users/manke/OneDrive/Documents/NetBeansProjects/FieldCT5WebApp/src/java/za/ac/tut/web/get_all.java</file>
+            <file>file:/C:/Users/manke/OneDrive/Documents/NetBeansProjects/FieldCT5WebApp/web/age_range.jsp</file>
+        </group>
+    </open-files>
+</project-private>
